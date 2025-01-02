@@ -1,4 +1,4 @@
-Welcome to the AirlinePerformance wiki!
+Paul's Airline Performance project
 
 Source Files
 US Dept of Transportation, Bureau of Transportation statistics https://www.bts.gov/
